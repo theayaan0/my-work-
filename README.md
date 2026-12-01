@@ -16,7 +16,7 @@ A Python workflow that inspects, cleans, transforms, and aggregates train schedu
 
 These projects demonstrate practical work with Power BI, Python, pandas, data preparation, visualization, and introductory machine learning. See each project folder for details, screenshots, setup instructions, and sharing notes.
 
-### [AI Writing Assistant]
+# [AI Writing Assistant]
 
 A beginner-friendly Python app that uses OpenAI or Google Gemini to create blog posts, draft emails, explain code, and write social media posts. It includes prompt templates, a creativity (temperature) slider, tone and length options, and plain text, Markdown, or bullet point formatting.
 
