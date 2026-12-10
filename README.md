@@ -1,6 +1,6 @@
 # Ayaan's Project Portfolio
 
-Selected projects in data analytics, business intelligence, and data engineering.
+Selected projects in data analytics, business intelligence, data engineering, and AI.
 
 ## Projects
 
@@ -12,18 +12,14 @@ An interactive Power BI report for job types, hiring activity, locations, compan
 
 A Python workflow that inspects, cleans, transforms, and aggregates train schedule data, then builds baseline journey-duration prediction models.
 
+### [AI Writing Assistant](AI-Writing-Assistant/)
+
+A Python app using OpenAI or Google Gemini to draft blogs, emails, code explanations, and social media posts. Includes prompt templates, temperature, tone, length, and output format controls.
+
+### [AI Knowledge Base — PDF RAG Chat](AI-Knowledge-Base/)
+
+A PDF question-answering app built with LangChain and ChromaDB. It retrieves relevant passages and gives grounded answers with citations to the source PDF and page.
+
 ## About
 
-These projects demonstrate practical work with Power BI, Python, pandas, data preparation, visualization, and introductory machine learning. See each project folder for details, screenshots, setup instructions, and sharing notes.
-
-# [AI Writing Assistant](AI-Writing-Assistant)
-A beginner-friendly Python app that uses OpenAI or Google Gemini to create blog posts, draft emails, explain code, and write social media posts. It includes prompt templates, a creativity (temperature) slider, tone and length options, and plain text, Markdown, or bullet point formatting.
-
-# Features
-Four ready-to-use writing templates
-OpenAI and Gemini provider selection
-Editable model name and temperature control
-Tone, length, and output format controls
-Download generated drafts as Markdown
-API keys loaded from environment variables (never put keys in source code)
-
+These projects demonstrate practical work with Power BI, Python, data preparation, visualization, machine learning, LLM APIs, and retrieval-augmented generation. See each project folder for setup instructions and details.
