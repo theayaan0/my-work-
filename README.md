@@ -20,6 +20,10 @@ A Python app using OpenAI or Google Gemini to draft blogs, emails, code explanat
 
 A PDF question-answering app built with LangChain and ChromaDB. It retrieves relevant passages and gives grounded answers with citations to the source PDF and page.
 
+### [AI Research Assistant](AI-Research-Assistant/)
+
+A Gradio app with agents for web search, evidence summarization, and structured research reports with source citations.
+
 ## About
 
 These projects demonstrate practical work with Power BI, Python, data preparation, visualization, machine learning, LLM APIs, and retrieval-augmented generation. See each project folder for setup instructions and details.
