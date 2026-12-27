@@ -24,6 +24,10 @@ A PDF question-answering app built with LangChain and ChromaDB. It retrieves rel
 
 A Gradio app with agents for web search, evidence summarization, and structured research reports with source citations.
 
+### [NEXIS Learning Copilot](https://nexis-learning-copilot-production.up.railway.app/)
+
+A deployed AI coding-learning assistant with a knowledge base, grounded answers with citations, streaming chat, user accounts, and usage analytics. [Live demo](https://nexis-learning-copilot-production.up.railway.app/) · [Source code](https://github.com/theayaan0/nexis-learning-copilot)
+
 ## About
 
 These projects demonstrate practical work with Power BI, Python, data preparation, visualization, machine learning, LLM APIs, and retrieval-augmented generation. See each project folder for setup instructions and details.
